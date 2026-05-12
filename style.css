@@ -1,0 +1,207 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: rgb(0, 0, 33);
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 70px;
+    background-color: rgb(5, 5, 63);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    list-style: none;
+    text-decoration: none;
+    margin: 0 20px;
+    /*top margin 0, right margin 20px, bottom margin 0, left margin 20px */
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+}
+
+nav ul li a:hover {
+    color: rgb(193, 135, 248);
+    font-weight: 600;
+}
+
+.left {
+    font-size: 1.5rem;
+}
+
+.firstSection {
+    display: flex;
+    justify-content: space-around;
+    margin: 70px 0;
+    align-items: center;
+}
+
+.firstSection>div {
+    width: 35%;
+
+}
+
+.leftSection {
+    font-size: 3rem
+}
+
+.leftSection .btn {
+    color: white;
+    background-color: #2722b4ec;
+    border: 2px solid white;
+    padding: 8px;
+    border-radius: 12px;
+    cursor: pointer;
+    /*cursor convert into hand*/
+    font-weight: 600;
+}
+
+.leftSection .buttons {
+    padding: 10px 0px;
+}
+
+.rightSection {
+    width: 80%;
+    margin: 25px 0;
+}
+
+.nameclr {
+    color: rgb(149, 63, 229)
+}
+
+#element {
+    color: rgb(193, 135, 248);
+    font-weight: 600;
+}
+
+hr {
+    width: 90%;
+    margin: 15px auto;
+    border: 0.5px solid rgb(193, 135, 248);
+}
+
+.secondSection {
+    font-size: 1.5rem;
+    margin: 10px 80px;
+    height: 70vh
+}
+
+
+.secondSection h1 {
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+.skills-heading {
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 2.5rem;
+}
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.skill-card {
+    background-color: rgb(5, 5, 63);
+    padding: 25px;
+    border-radius: 15px;
+    transition: 0.3s ease;
+    border: 1px solid transparent;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    border-color: rgb(193, 135, 248);
+}
+
+.skill-card h3 {
+    color: rgb(193, 135, 248);
+    margin-bottom: 15px;
+}
+
+.skill-card p {
+    line-height: 1.8;
+    font-size: 1rem;
+}
+
+.infoSection {
+    padding: 80px;
+}
+
+.project-card {
+    background-color: rgb(5, 5, 63);
+    padding: 30px;
+    border-radius: 15px;
+    margin-top: 30px;
+    transition: 0.3s ease;
+    border: 1px solid transparent;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    border-color: rgb(193, 135, 248);
+}
+
+.project-card h2 {
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+    color: white;
+}
+
+.project-card h2 a {
+    color: rgb(193, 135, 248);
+    margin-left: 10px;
+    text-decoration: none;
+}
+
+.project-card h2 a:hover {
+    color: white;
+}
+
+.tech-stack {
+    color: rgb(193, 135, 248);
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.project-card p {
+    line-height: 1.8;
+    color: #d1d5db;
+}
+
+
+.social_media i {
+    padding-right: 10px;
+    color: white;
+    opacity: 0.5;
+    font-size: 1.5rem;
+}
+
+.social_media i:hover {
+    opacity: 2;
+    transform: scale(1.1);
+}
